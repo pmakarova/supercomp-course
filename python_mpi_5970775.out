@@ -1,0 +1,116 @@
+Date              = Sat Dec 13 18:16:26 MSK 2025
+Hostname          = n01p090
+Working Directory = /home/ipmmstudy2/tm5u12
+
+Number of Nodes Allocated = 4
+Number of Tasks Allocated = 112
+=== Running with 1 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 1
+MPI 2D Done. Grid: 1000x1000, Procs: 1, Time: 19.018263 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+
+=== Running with 2 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 2
+[n01p090:02077] 1 more process has sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:02077] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+MPI 2D Done. Grid: 1000x1000, Procs: 2, Time: 12.432111 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+
+=== Running with 4 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 4
+MPI 2D Done. Grid: 1000x1000, Procs: 4, Time: 2.769660 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+[n01p090:02119] 3 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:02119] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+
+=== Running with 8 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 8
+MPI 2D Done. Grid: 1000x1000, Procs: 8, Time: 1.578712 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+[n01p090:02220] 7 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:02220] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+
+=== Running with 16 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 16
+MPI 2D Done. Grid: 1000x1000, Procs: 16, Time: 0.884440 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+[n01p090:02405] 15 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:02405] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+
+=== Running with 28 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 28
+MPI 2D Done. Grid: 1000x1000, Procs: 28, Time: 0.561671 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+[n01p090:02756] 27 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:02756] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+
+=== Running with 56 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p090
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 56
+MPI 2D Done. Grid: 1000x1000, Procs: 56, Time: 0.333450 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+[n01p090:03360] 55 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:03360] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+
+=== Running with 112 processes ===
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   n01p091
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+MPI world size = 112
+MPI 2D Done. Grid: 1000x1000, Procs: 112, Time: 0.221994 s
+Max temperature: 100.000000
+Checksum: 1.105560000000e+07
+[n01p090:03967] 111 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[n01p090:03967] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+

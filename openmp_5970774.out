@@ -1,0 +1,70 @@
+Date              = Sat Dec 13 18:12:51 MSK 2025
+Hostname          = n01p066
+Working Directory = /home/ipmmstudy2/tm5u12
+
+CPUs per task = 48
+=== OpenMP Scaling Study ===
+=== Running with 1 threads ===
+OpenMP (1 threads): 1.213 sec
+Max temperature: 100.000000
+
+real	0m1.220s
+user	0m1.211s
+sys	0m0.007s
+
+=== Running with 2 threads ===
+OpenMP (2 threads): 0.609 sec
+Max temperature: 100.000000
+
+real	0m0.614s
+user	0m1.213s
+sys	0m0.010s
+
+=== Running with 4 threads ===
+OpenMP (4 threads): 0.338 sec
+Max temperature: 100.000000
+
+real	0m0.342s
+user	0m1.353s
+sys	0m0.005s
+
+=== Running with 8 threads ===
+OpenMP (8 threads): 0.203 sec
+Max temperature: 100.000000
+
+real	0m0.207s
+user	0m1.623s
+sys	0m0.006s
+
+=== Running with 16 threads ===
+OpenMP (16 threads): 0.167 sec
+Max temperature: 100.000000
+
+real	0m0.170s
+user	0m2.667s
+sys	0m0.016s
+
+=== Running with 24 threads ===
+OpenMP (24 threads): 0.123 sec
+Max temperature: 100.000000
+
+real	0m0.126s
+user	0m2.937s
+sys	0m0.028s
+
+=== Running with 32 threads ===
+OpenMP (32 threads): 0.101 sec
+Max temperature: 100.000000
+
+real	0m0.105s
+user	0m3.236s
+sys	0m0.013s
+
+=== Running with 48 threads ===
+OpenMP (48 threads): 0.082 sec
+Max temperature: 100.000000
+
+real	0m0.086s
+user	0m3.823s
+sys	0m0.046s
+
